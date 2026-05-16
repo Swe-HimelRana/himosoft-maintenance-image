@@ -1,0 +1,45 @@
+services:
+  status-page:
+    build: .
+    container_name: status-page
+    restart: unless-stopped
+
+    ports:
+      - "8080:8080"
+
+    environment:
+      PORT: 8080
+
+      # Customer branding
+      COMPANY_NAME: "Acme Corporation"
+      WEBSITE_URL: "https://www.acme.example"
+      CONTACT_EMAIL: "support@acme.example"
+      LOGO_URL: "https://himosoft.com.bd/shortlogo.png"
+      SHOW_POWERED_BY: "true"
+
+      # underdevelopment | maintenance
+      SITE_MODE: maintenance
+      COMEBACK_AT: "2026-06-01T09:00:00+06:00"
+
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "node",
+          "-e",
+          "require('http').get('http://127.0.0.1:8080/',r=>process.exit(r.statusCode===200?0:1)).on('error',()=>process.exit(1))",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+# ── Use pre-built image from GHCR (instead of build) ─────────────────────────
+#
+# services:
+#   status-page:
+#     image: ghcr.io/YOUR_GITHUB_USER/himosoft-under-development:latest
+#     ...
+#     environment:
+#       COMPANY_NAME: "Acme Corporation"
+#       ...

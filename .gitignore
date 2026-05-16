@@ -1,0 +1,5 @@
+.env
+node_modules/
+
+# Generated at build/runtime — do not commit customer config
+public/config.js

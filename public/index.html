@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#070b14" />
+    <title>We'll be back soon</title>
+    <meta
+      name="description"
+      content="This site is temporarily unavailable. We'll be back online shortly."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="config.js" defer></script>
+    <script src="js/app.js" defer></script>
+  </head>
+  <body>
+    <div class="bg" aria-hidden="true">
+      <div class="bg__mesh"></div>
+      <div class="bg__grid"></div>
+      <div class="bg__orb bg__orb--1"></div>
+      <div class="bg__orb bg__orb--2"></div>
+      <div class="bg__orb bg__orb--3"></div>
+    </div>
+
+    <main class="shell">
+      <header class="brand">
+        <div class="brand__mark" id="brand-mark-default" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="4" y="4" width="40" height="40" rx="12" class="mark-bg" />
+            <path
+              d="M14 30V18l10 6 10-6v12l-10 6-10-6z"
+              class="mark-icon"
+              stroke-width="1.5"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </div>
+        <img
+          class="brand__logo"
+          id="brand-logo"
+          src=""
+          alt=""
+          width="48"
+          height="48"
+          hidden
+        />
+        <span class="brand__name" id="brand-name">Loading</span>
+      </header>
+
+      <section class="card" aria-labelledby="status-title">
+        <div class="card__glow" aria-hidden="true"></div>
+
+        <div class="status-pill" id="status-pill">
+          <span class="status-pill__dot" aria-hidden="true"></span>
+          <span id="status-label">Loading</span>
+        </div>
+
+        <h1 class="card__title" id="status-title">We'll be back soon</h1>
+        <p class="card__lead" id="status-message">
+          Our team is preparing something better for you.
+        </p>
+
+        <section
+          class="countdown"
+          id="countdown-section"
+          hidden
+          aria-label="Estimated return time"
+        >
+          <p class="countdown__label">Estimated return</p>
+          <div class="countdown__grid" id="countdown-grid" role="timer">
+            <div class="countdown__unit">
+              <div class="countdown__flip">
+                <span class="countdown__value" id="cd-days">00</span>
+              </div>
+              <span class="countdown__name">Days</span>
+            </div>
+            <div class="countdown__sep" aria-hidden="true">:</div>
+            <div class="countdown__unit">
+              <div class="countdown__flip">
+                <span class="countdown__value" id="cd-hours">00</span>
+              </div>
+              <span class="countdown__name">Hours</span>
+            </div>
+            <div class="countdown__sep" aria-hidden="true">:</div>
+            <div class="countdown__unit">
+              <div class="countdown__flip">
+                <span class="countdown__value" id="cd-minutes">00</span>
+              </div>
+              <span class="countdown__name">Minutes</span>
+            </div>
+            <div class="countdown__sep" aria-hidden="true">:</div>
+            <div class="countdown__unit">
+              <div class="countdown__flip">
+                <span class="countdown__value" id="cd-seconds">00</span>
+              </div>
+              <span class="countdown__name">Seconds</span>
+            </div>
+          </div>
+          <p class="countdown__target" id="countdown-target"></p>
+        </section>
+
+        <div class="actions">
+          <a
+            class="btn btn--primary"
+            id="website-btn"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            hidden
+          >
+            Visit Official Website
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path
+                d="M5 3h8v8M14 2 7 9M14 2H9M14 2v5"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+          <button type="button" class="btn btn--ghost" id="contact-btn" hidden>
+            Contact Support
+          </button>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p class="footer__copy">
+          &copy; <span id="year"></span> <span id="footer-company"></span>. All rights
+          reserved.
+        </p>
+        <p class="footer__contact" id="footer-contact" hidden>
+          Need help?
+          <button type="button" class="footer__email" id="email-link" hidden></button>
+        </p>
+        <p class="footer__powered" id="powered-by" hidden>
+          Powered by
+          <a href="https://himosoft.com.bd" target="_blank" rel="noopener noreferrer"
+            >HimoSoft</a
+          >
+        </p>
+      </footer>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "status-page",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:config": "node scripts/generate-config.js",
+    "predev": "npm run build:config",
+    "dev": "node scripts/serve.js",
+    "prestart": "npm run build:config",
+    "start": "node scripts/serve.js"
+  }
+}
